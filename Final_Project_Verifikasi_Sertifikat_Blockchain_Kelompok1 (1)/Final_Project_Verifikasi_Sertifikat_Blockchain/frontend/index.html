@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verifikasi Sertifikat Akademik</title>
+<style>body{font:16px Arial;max-width:720px;margin:40px auto;padding:0 16px}input,button{display:block;width:100%;box-sizing:border-box;padding:12px;margin:8px 0}button{background:#174ea6;color:white;border:0;border-radius:6px}.note{background:#eef5ff;padding:12px}</style>
+<h1>Verifikasi Sertifikat Akademik</h1>
+<p class="note">Template antarmuka demo. Gunakan data uji; jangan masukkan data pribadi atau private key.</p>
+<label>Alamat kontrak lokal</label><input placeholder="0x... alamat hasil deploy">
+<label>Certificate ID</label><input value="CERT-2026-0001">
+<label>Document hash (bytes32)</label><input placeholder="0x... 64 digit hex">
+<button type="button" onclick="document.getElementById('status').textContent='Hubungkan ethers.js dan ABI kontrak untuk mengaktifkan verifikasi.'">Verifikasi</button>
+<pre id="status">Status: belum diperiksa.</pre>
+<p>Catatan: frontend ini adalah template visual, belum terhubung ke provider/ABI.</p>

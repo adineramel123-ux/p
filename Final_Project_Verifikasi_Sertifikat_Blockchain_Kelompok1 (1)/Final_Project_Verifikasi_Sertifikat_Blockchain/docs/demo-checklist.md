@@ -1,0 +1,11 @@
+# Checklist Demo
+- [ ] Tampilkan struktur repository.
+- [ ] Jalankan `npx hardhat compile`; rekam output aktual.
+- [ ] Jalankan `npx hardhat test`; rekam hasil aktual.
+- [ ] Jalankan `npx hardhat node`.
+- [ ] Deploy kontrak ke localhost dan catat alamat hasil deploy.
+- [ ] Issue sertifikat uji.
+- [ ] Verifikasi dengan hash cocok dan hash salah.
+- [ ] Revoke sertifikat lalu verifikasi ulang.
+- [ ] Tunjukkan transaksi non-owner ditolak.
+- [ ] Jelaskan batasan dan analisis keamanan.
